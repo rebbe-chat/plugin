@@ -1,0 +1,15 @@
+{
+  "name": "rebbe-chat",
+  "description": "The Rebbe.Chat plugin: the Lubavitcher Rebbe's talks and letters, with cited answers.",
+  "owner": {
+    "name": "Rebbe.Chat",
+    "url": "https://rebbe.chat"
+  },
+  "plugins": [
+    {
+      "name": "rebbe-chat",
+      "source": "./",
+      "description": "Search and read the Lubavitcher Rebbe's talks and letters, and answer with a cited link for every claim."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "rebbe-chat",
+  "displayName": "Rebbe.Chat",
+  "version": "1.0.0",
+  "description": "Search and read the Lubavitcher Rebbe's talks (sichos and maamarim) and the letters of Igros Kodesh in Hebrew, Yiddish and English, and answer with a citation for every claim that links to the exact passage.",
+  "author": {
+    "name": "Rebbe.Chat",
+    "url": "https://rebbe.chat"
+  },
+  "homepage": "https://rebbe.chat",
+  "repository": "https://github.com/rebbe-chat/plugin",
+  "license": "MIT",
+  "keywords": [
+    "chabad",
+    "chassidus",
+    "torah",
+    "hebrew",
+    "yiddish",
+    "research",
+    "citations"
+  ],
+  "privacyPolicyUrl": "https://rebbe.chat/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

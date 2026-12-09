@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rebbe-chat": {
+      "type": "http",
+      "url": "https://api.rebbe.chat/mcp"
+    }
+  }
+}
