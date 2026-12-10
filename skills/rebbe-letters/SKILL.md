@@ -9,7 +9,7 @@ description: Find, list and read letters of Rabbi Menachem Mendel Schneerson, th
 
 1. **By subject:** call `search_igros` with the subject. Narrow it with a volume or a date range when the user gives one.
 2. **By volume or number:** call `list_igros_volumes` to see the volumes and their letter-number ranges, then `list_igros_letters` for one volume (a page at a time, `limit` up to 100). Each row has a letter id.
-3. **Read a letter:** call `fetch` with `letter:<id>`. It returns an excerpt of each passage with the letter's link, not the whole letter; a long letter comes a page at a time: pass `metadata.next_cursor` back as `cursor` until there is none. Never reconstruct the rest of a letter: give the link.
+3. **Read a letter:** call `fetch` with `letter:<id>`. A long letter comes a page at a time: pass `metadata.next_cursor` back as `cursor` until there is none.
 4. **Answer** in the language of the question. Give the volume and letter number, the date the letter carries, and the link the tool returned. Cite each claim with `[P:<passage id>]` when a search result gave one. Keep quotes in the original Hebrew or Yiddish with a translation in brackets.
 
 ## Notes
