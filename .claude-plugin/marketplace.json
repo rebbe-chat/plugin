@@ -1,6 +1,6 @@
 {
   "name": "rebbe-chat",
-  "description": "The Rebbe.Chat plugin: the Lubavitcher Rebbe's talks and letters, with cited answers.",
+  "description": "The Rebbe.Chat plugin: the talks and letters of Rabbi Menachem Mendel Schneerson, the Lubavitcher Rebbe, with cited answers.",
   "owner": {
     "name": "Rebbe.Chat",
     "url": "https://rebbe.chat"
@@ -9,7 +9,7 @@
     {
       "name": "rebbe-chat",
       "source": "./",
-      "description": "Search and read the Lubavitcher Rebbe's talks and letters, and answer with a cited link for every claim."
+      "description": "Search and read the talks and letters of Rabbi Menachem Mendel Schneerson, the Lubavitcher Rebbe, and answer with a cited link for every claim."
     }
   ]
 }

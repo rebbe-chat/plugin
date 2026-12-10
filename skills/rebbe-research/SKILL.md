@@ -1,6 +1,6 @@
 ---
 name: rebbe-research
-description: Answer a question about the Lubavitcher Rebbe's teachings, a concept of Chassidus, or what the Rebbe said on a subject, from the Rebbe.Chat archive of talks and letters, with a citation for every claim. Use when the user asks what the Rebbe said, taught or wrote about something, in English, Hebrew or Yiddish.
+description: Answer a question about the teachings of Rabbi Menachem Mendel Schneerson, the Lubavitcher Rebbe, a concept of Chassidus, or what the Rebbe said on a subject, from the Rebbe.Chat archive of talks and letters, with a citation for every claim. Use when the user asks what the Rebbe said, taught or wrote about something, in English, Hebrew or Yiddish.
 ---
 
 # Research a question in the Rebbe's talks and letters
@@ -10,7 +10,7 @@ The Rebbe.Chat tools read a fixed archive: the Rebbe's talks (sichos and maamari
 ## Steps
 
 1. **Search both corpora.** Call `search` (talks) and `search_igros` (letters) with the user's question. Search in the language the question was asked in, and also in Hebrew when the question is in English, because most source text is Hebrew or Yiddish. Use `k` of 8 to 12.
-2. **Read before quoting.** Call `fetch` with the id a result gives (`passage:<id>`, `letter:<id>`, `work:<id>`, `event:<key>`), written kind first as the result writes it. A snippet is not enough to state what a passage says.
+2. **Read before quoting.** Call `fetch` with the id a result gives (`passage:<id>`, `letter:<id>`, `work:<id>`, `event:<key>`), written kind first as the result writes it. The tools return excerpts of at most 40 words with a link, never a whole text: state only what the excerpt supports, never fill in the rest from memory, and send the user to the link to read the whole.
 3. **Widen when a result is thin.**
    - A word or idea of Chassidus (bittul, dira betachtonim, ahavas Yisroel): call `explain_concept`. Its passages come from Sefer HaErachim, a secondary source; say so and never present them as the Rebbe's own words.
    - The same talk in another edition or language: call `get_parallels` with the passage id.

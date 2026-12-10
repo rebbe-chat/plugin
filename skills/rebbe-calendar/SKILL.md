@@ -1,6 +1,6 @@
 ---
 name: rebbe-calendar
-description: Find which talks the Lubavitcher Rebbe gave on a given date, in a given week, or on a Hebrew calendar day (for example Yud Shvat or Yud-Tes Kislev) across the years, through the Rebbe.Chat tools. Use when the user asks what the Rebbe said on a date, a yahrzeit or a festival.
+description: Find which talks Rabbi Menachem Mendel Schneerson, the Lubavitcher Rebbe, gave on a given date, in a given week, or on a Hebrew calendar day (for example Yud Shvat or Yud-Tes Kislev) across the years, through the Rebbe.Chat tools. Use when the user asks what the Rebbe said on a date, a yahrzeit or a festival.
 ---
 
 # Find talks by date
